@@ -1,0 +1,23 @@
+# DuckDB database files
+*.duckdb
+*.duckdb.wal
+
+# Raw datasets
+*.csv
+
+# macOS files
+.DS_Store
+# VS Code settings
+.vscode/
+# DuckDB database files
+*.duckdb
+*.duckdb.wal
+
+# Raw datasets
+*.csv
+
+# macOS files
+.DS_Store
+
+# VS Code settings
+.vscode/
