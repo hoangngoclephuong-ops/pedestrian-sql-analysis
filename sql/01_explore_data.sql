@@ -82,51 +82,8 @@ FROM pedestrian.main.pedestrian_counts
 GROUP BY Year
 ORDER BY Year;
 
--- Check possible duplicate sensor observations
-SELECT
-    Sensor_ID,
-    Date_Time,
-    COUNT(*) AS occurrences
-FROM pedestrian.main.pedestrian_counts
-GROUP BY Sensor_ID, Date_Time
-HAVING COUNT(*) > 1
-ORDER BY occurrences DESC;
 
 SELECT
-    Year,
-    COUNT(*) AS number_of_records
-FROM pedestrian.main.pedestrian_counts
-GROUP BY Year
-ORDER BY Year;
-
-
-SELECT
-    Day,
-    COUNT(*) AS number_of_records
-FROM pedestrian.main.pedestrian_counts
-GROUP BY Day
-ORDER BY Day;
-
-
-SELECT COUNT(*) AS duplicate_groups
-FROM (
-    SELECT
-        Sensor_ID,
-        Date_Time
-    FROM pedestrian.main.pedestrian_counts
-    GROUP BY Sensor_ID, Date_Time
-    HAVING COUNT(*) > 1
-) AS duplicates;
-
-
-SELECT
-    SUM(occurrences - 1) AS extra_duplicate_rows
-FROM (
-    SELECT
-        Sensor_ID,
-        Date_Time,
-        COUNT(*) AS occurrences
-    FROM pedestrian.main.pedestrian_counts
-    GROUP BY Sensor_ID, Date_Time
-    HAVING COUNT(*) > 1
-) AS duplicates;
+    COUNT(*) AS total_rows,
+    COUNT(DISTINCT ID) AS unique_ids
+FROM pedestrian.main.pedestrian_counts;

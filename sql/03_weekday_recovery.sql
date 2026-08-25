@@ -1,7 +1,6 @@
 --WEEKDAY RECOVERY ANALYSIS
 -- Question:
--- Did Melbourne locations recover their weekday
--- pedestrian traffic after 2020?
+-- Did Melbourne locations recover their weekday pedestrian traffic after 2020?
 
 
 
