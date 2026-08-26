@@ -126,6 +126,37 @@ levels in 2022, particularly during weekdays. This suggests post-2020
 recovery should be evaluated by both **location and day of week**,
 rather than overall city traffic alone.
 
+## Key Findings
+
+### 1. Weekend and weekday recovery differed across Melbourne
+
+![Uploading Screenshot 2026-08-26 at 19.21.02.png…]()
+
+
+Most locations remained below their 2019 baseline by 2022. However,
+several locations showed weekend-led recovery, while Waterfront City and
+Swanston St - RMIT Building 80 grew on both weekends and weekdays.
+
+### 2. Waterfront City followed a different recovery path from the CBD
+
+<img width="471" height="266" alt="Screenshot 2026-08-26 at 19 19 14" src="https://github.com/user-attachments/assets/34c0db95-1ec2-4551-8916-8c8ce18eb3b1" />
+
+
+
+Town Hall (West) experienced a major decline in 2020 and remained below
+its pre-pandemic pedestrian traffic level in 2022. Waterfront City,
+although operating at a much lower absolute volume, showed strong
+recovery by 2022.
+
+### 3. Waterfront City's daily traffic pattern also changed
+
+<img width="673" height="297" alt="Screenshot 2026-08-26 at 19 20 20" src="https://github.com/user-attachments/assets/4bce8825-ebec-4f80-b8d6-00634eea9d7d" />
+
+
+The hourly distribution changed between 2019 and 2022. The 2019 profile
+contained sharper peaks, including a strong evening peak around 20:00,
+while 2022 showed a broader afternoon and early-evening pattern.
+
 ## Limitations
 
 Pedestrian traffic is not the same as retail sales or profitability.
@@ -150,13 +181,14 @@ The final comparison includes only locations with observations in both
 
 ``` text
 Data project/
+├── charts/
+│   ├── weekend_weekday_change.png
+│   ├── annual_trend.png
+│   └── hourly_profile.png
+├── data/
 ├── sql/
-│   ├── 01_explore_data.sql
-│   ├── 02_weekend_analysis.sql
-│   ├── 03_weekday_recovery.sql
-│   └── 04_combined_analysis.sql
-├── .gitignore
-└── README.md
+├── README.md
+└── pedestrian.duckdb
 ```
 
 ## Main Conclusion
