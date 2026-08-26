@@ -130,7 +130,8 @@ rather than overall city traffic alone.
 
 ### 1. Weekend and weekday recovery differed across Melbourne
 
-![Uploading Screenshot 2026-08-26 at 19.21.02.png…]()
+<img width="885" height="529" alt="Screenshot 2026-08-26 at 19 21 02" src="https://github.com/user-attachments/assets/5d971309-a743-402b-9e2b-9cf8198224c6" />
+
 
 
 Most locations remained below their 2019 baseline by 2022. However,
